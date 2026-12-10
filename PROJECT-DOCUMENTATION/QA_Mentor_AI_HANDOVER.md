@@ -1,6 +1,6 @@
 # QA Mentor AI — Master Handover
 
-**Updated:** 2026-12-09 (Europe/London)  
+**Updated:** 2026-12-10 (Europe/London)
 **Authoritative project:** PROJECT_ROOT  
 **Backup root:** BACKUP_ROOT
 
@@ -91,3 +91,10 @@ Explain the objective briefly in beginner-friendly terms; inspect before editing
 ## Instructions for the new ChatGPT account
 
 Read this file first, then review PROJECT_ROADMAP.md, ARCHITECTURE.md, DATABASE_STATUS.md, DATABASE_SCHEMA.md, DECISION_LOG.md, COMPLETED_PHASES.md, KNOWN_ISSUES.md, and CODEX_EXECUTION_LOG.md. Treat current project files as implementation evidence and this record as product-history context. Continue with Phase 6.3 only after the Product Owner approves actual implementation; do not restart or redesign the project. Keep database verification outstanding. Never start FastAPI while startup schema creation/raw DDL/automatic curriculum seeding remain. The Product Owner's 100% rule is authoritative. Preserve the unapplied migration and live database checks; do not change either database or start FastAPI. Use consolidated Codex prompts, protect QAMentorAI and QAMentorAI_QA, and explain technical steps in beginner-friendly language.
+
+## Version control
+
+- Git repository: `main`, tracking `origin/main` at `https://github.com/Prasadpolisetty3/QA-Mentor`.
+- Initial project baseline commit: `f98ef2d5fbbe9100eef4805776042a8718766cbe`.
+- The GitHub repository is public. Never commit `.env` files, SQL backups, database files, learner evidence, or generated caches.
+- A current GitHub setup and initial push report is stored in `PROJECT-DOCUMENTATION/GITHUB_SETUP_AND_INITIAL_PUSH_REPORT.md`.

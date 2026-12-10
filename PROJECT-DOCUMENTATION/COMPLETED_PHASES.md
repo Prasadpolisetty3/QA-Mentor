@@ -1,6 +1,6 @@
 # QA Mentor AI — Completed Phases and Evidence
 
-**Updated:** 2026-12-09 (Europe/London)
+**Updated:** 2026-12-10 (Europe/London)
 
 ## Approved designs
 - Steps 2–5: requirements/architecture, Knowledge Engine and Day 1 teaching, Practical Engineering Engine, and separate Admin Dashboard.
@@ -21,3 +21,11 @@ Source now defines 12 generated questions, 100% assessment pass, 100% practice p
 
 ## Not complete
 Phase 6.3 FastAPI integration is not started. Legacy startup still calls create_all, raw ALTER and curriculum upserts. No backend startup is safe until removed and reviewed. Auth/RBAC, Admin APIs, evidence upload/storage, question-bank review, new-schema integration, and runtime login/grants are incomplete. The 100% decision is authoritative; the new DB constraint revision and live data/configuration checks remain pending SQL Server access.
+
+## GitHub setup and initial push — 2026-12-10
+
+- Initialized Git at the project root on `main`; the repository had no prior Git history.
+- Pushed the approved 92-file project baseline to `https://github.com/Prasadpolisetty3/QA-Mentor`.
+- Initial commit: `f98ef2d5fbbe9100eef4805776042a8718766cbe` (`Initial QA Mentor AI project baseline`).
+- GitHub branch and local `origin/main` were independently verified at the same commit. The repository is public.
+- Real `.env`, caches, build outputs, temporary build-check copies, migration backup snapshots, database backups, and evidence are excluded by `.gitignore` or were not staged.

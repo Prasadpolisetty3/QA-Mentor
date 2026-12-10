@@ -1,6 +1,6 @@
 # QA Mentor AI — Known Issues and Safe Next Actions
 
-**Updated:** 2026-12-09 (Europe/London)
+**Updated:** 2026-12-10 (Europe/London)
 
 | Issue | Evidence/status | Safest next action |
 |---|---|---|
@@ -15,7 +15,6 @@
 | Assessment DB state pending | Source now generates 12 questions and uses 100%; no normalized assessment seed exists. Current DB revision/configuration is unverified and d94f5a2c1000 is unapplied. Admin assessment is a placeholder without settings. | After read-only DB verification, inspect assessment rows and review the pending migration before any approved migration run. |
 | Practical DB constraint pending | Scoring source/schema metadata use 100%; live database constraint is unverified. | Verify SQL Server and live schema before reviewing or running the follow-up migration. |
 | Evidence handling absent | No upload/storage implementation found in inspected source. | Implement only after storage/ownership/backup design and auth are approved. |
-| No Git metadata | No .git directory at PROJECT_ROOT. | Track changes through backups/file inventory until a repository workflow is explicitly established. |
 
 Keep both databases protected. Do not expose learner APIs until authentication and the ORM-to-migration schema mapping are complete.
 
@@ -27,3 +26,8 @@ Keep both databases protected. Do not expose learner APIs until authentication a
 - Runtime ORM/schema mismatch discovered. app/models.py maps legacy qa.topics, qa.progress, qa.assessment_attempts, and qa.practice_attempts; the version-controlled migrations define normalized lesson, assessment, and submission tables instead. The existing curriculum seed therefore cannot be safely moved into a standalone SQL seed operation until its mapping to the normalized schema is designed. Curriculum remains available from version-controlled source; no DB seed was run.
 - Live database state, readiness, migration revision, runtime grants, evidence quota behavior, and migration d94f5a2c1000_full_score_thresholds remain unverified. No database connection, migration, or application server was started.
 - HTTP integration harness limitation: the installed Starlette/httpx test client hung on an in-process health request. Deterministic handler and session unit tests pass; end-to-end HTTP transport behavior remains to be verified after the compatible test harness is established.
+
+## GitHub visibility and configuration note (2026-12-10)
+
+- Initial source baseline is pushed to the public Prasadpolisetty3/QA-Mentor repository on main. Do not push learner data, environment files, backups, or evidence.
+- Existing local-only SQL Server and D-drive launcher defaults remain in source to preserve the working Windows setup; they are configuration details, not credentials. Review portability before running the project on another machine.

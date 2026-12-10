@@ -50,3 +50,13 @@
 - Added isolated safety/session tests. Full backend unittest result: 21 tests passed. In-memory Python syntax compilation passed for the modified backend files and added test.
 - Did not start FastAPI; did not connect to, migrate, or modify either SQL Server database.
 - Outstanding: map legacy ORM routes and curriculum import to the normalized migration schema; implement an explicit reviewed seed command after that mapping; implement real authentication/RBAC; verify live SQL connectivity/readiness and runtime principal grants. The installed Starlette/httpx HTTP client hangs and requires a compatible harness before end-to-end transport checks.
+
+## 2026-12-10 — GitHub setup and initial push
+
+- Verified Git 2.55.0.windows.4 and Git Credential Manager 2.9.0; authenticated account `Prasadpolisetty3` has push access to its empty `QA-Mentor` repository.
+- Backed up 13 project documentation and root Markdown files before privacy cleanup; SHA-256 comparison passed. Backup is outside the project under `BACKUP_ROOT`.
+- Expanded `.gitignore` for secret-bearing environment files, SQL data/backups, learner uploads, dependencies, caches, logs, generated output, local build checks, and migration snapshots.
+- Replaced local paths, machine hostname, and Windows account references in Markdown and example environment files with generic placeholders. Kept the actual `backend/.env` untracked.
+- Reviewed 92 staged files (460,333 bytes). No credential literal was found; one `openrouter_api_key` configuration field with an empty default was a scanner match, not a secret.
+- Created and pushed initial commit `f98ef2d5fbbe9100eef4805776042a8718766cbe` to `main`; local `origin/main`, `git ls-remote`, and GitHub branch metadata agreed.
+- No application dependencies, source logic, databases, or migrations were changed. Public repository visibility was retained as created by the Product Owner.
