@@ -1,0 +1,60 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.next/
+node_modules/
+dist/
+.pytest_cache/
+
+# QA Mentor AI local and sensitive files
+# Environment-specific credentials and machine settings
+.env
+.env.*
+!.env.example
+!**/.env.example
+!**/.env.*.example
+
+# Database files, exports, and backups
+*.bak
+*.mdf
+*.ndf
+*.ldf
+*.trn
+*.bacpac
+*.dacpac
+*.sqlite
+*.sqlite3
+*.db
+
+# Local learner uploads and evidence
+**/evidence/
+**/uploads/
+**/private-storage/
+
+# Dependency caches, generated output, logs, and IDE state
+**/node_modules/
+**/.next/
+**/.next-*/
+**/.next-dev/
+**/.npm-cache/
+**/.cache/
+**/.venv/
+**/venv/
+**/__pycache__/
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+**/coverage/
+**/dist/
+**/build/
+**/out/
+**/logs/
+*.log
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
+
+# Local verification snapshots and migration dependency backups
+/frontend-build-check*/
+/migration-backups/
